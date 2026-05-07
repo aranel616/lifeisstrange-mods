@@ -1,0 +1,10 @@
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/wwiseaudio/pc/e1_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode02/lifeisstrangegame/wwiseaudio/pc/e2_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode03/lifeisstrangegame/wwiseaudio/pc/e3_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode04/lifeisstrangegame/wwiseaudio/pc/e4_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode04/lifeisstrangegame/wwiseaudio/pc/e4_s05_5a_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode04/lifeisstrangegame/wwiseaudio/pc/e4_s08_8b_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode05/lifeisstrangegame/wwiseaudio/pc/e5_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode05/lifeisstrangegame/wwiseaudio/pc/e5_s01_1c_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode05/lifeisstrangegame/wwiseaudio/pc/e5_s05_5d_music.stm.pck
+/home/nyx/.steam/steam/steamapps/common/Life Is Strange/share/data/lifeisstrangegame/build/pcconsole/dlc/episode05/lifeisstrangegame/wwiseaudio/pc/e5_s07_7b_music.stm.pck
